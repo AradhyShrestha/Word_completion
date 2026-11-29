@@ -1,0 +1,16 @@
+# Streamlit application
+streamlit
+
+# Model inference and numerical operations
+tensorflow==2.21.0
+numpy
+
+# Text preprocessing
+nltk
+
+# Training notebook / dataset handling
+pandas
+matplotlib
+seaborn
+jupyterlab
+ipykernel
